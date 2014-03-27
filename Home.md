@@ -1,6 +1,6 @@
 ### Version Support ###
 
-Splunk 6.x -- Palo Alto Networks App 4.x
+Splunk 6.x -- Palo Alto Networks App 4.x  
 Splunk 5.x -- Palo Alto Networks App 3.x
 
 ### Source types ###
