@@ -16,6 +16,8 @@ This would cause the firewall with management IP 192.168.4.211 to receive the us
 
 **Command: `pantag`**
 
+Added in App version 4.1
+
 Tagging and IP address means setting metadata on the firewall for that IP, which causes it to be added to corresponding Dynamic Address Groups in the firewall security policy.  For example, you could create a rule in the security policy that blocks and IP address with the tag 'bad-actor'.  Initially, no IP addresses would be blocked, but you can create a search in Splunk for criteria that represents a problem device, and trigger a tagging of that IP address with the 'bad-actor' tag.  The firewall would add the IP address to the Dynamic Address Group in the policy automatically and begin blocking the IP.
 
 Blocking a bad actor is just the beginning, and you aren't limited to allow or deny as your options.  You could tag an IP address for additional scrutiny by the Threat Prevention engine, or as a known trusted server to be given additional permissions.  The behaviors are defined by your security policy, and how you treat IP addresses with specific tags.
