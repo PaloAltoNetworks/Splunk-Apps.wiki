@@ -12,7 +12,7 @@ If authentication logs are being indexed by Splunk, then Splunk can share knowle
 
 This would cause the firewall with management IP 192.168.4.211 to receive the user-to-IP mapping.  The mapping times out after 30 minutes.
 
-### Tag an IP address
+### Tag an IP address for a Dynamic Address Group
 
 **Command: `pantag`**
 
@@ -30,7 +30,7 @@ In this example, any device that downloads a malicious file as determined by [Wi
 
 Note:  IP is tagged on the firewall immediately, however, it can take up to 60 seconds for the tagged IP addresses to show up in the corresponding Dynamic Address Group in the security policy.  This delay is intentional to prevent accidental DoS scenarios.
 
-### Modify address objects
+### Modify address group objects
 
 **Command: `panblock`**
 
