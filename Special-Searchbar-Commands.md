@@ -1,3 +1,8 @@
+  
+### This page has been deprecated.  Please refer to the new documentation site at http://pansplunk.readthedocs.org/en/latest/commands.html ###
+
+
+
 There are 3 custom commands in the app that can call back to the Palo Alto Networks next-generation firewall to make changes.  These commands take the events from the search as input, and make changes to the firewall according to how you use them.
 
 ### Share user login information
